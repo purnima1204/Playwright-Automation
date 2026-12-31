@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9598","@web Client App Login for iphone 13 pro","","2026-12-30","passed","2026-12-30","","clientAppPO.spec.js","",""
+"","6437","@web Client App Login for ADIDAS ORIGINAL","","2026-12-30","passed","2026-12-30","","clientAppPO.spec.js","",""
+"","15735","@Webst Client App login","","2026-12-30","passed","2026-12-30","","client-app.spec.js","",""

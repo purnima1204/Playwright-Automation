@@ -1,0 +1,33 @@
+tagname#id or #id
+tagname.class or .classname
+[attribute = 'value']
+parenttagname >>childtagname
+
+
+1. https://rahulshettyacademy.com/client/#/auth/login
+automation9@gmail.com
+Test@123
+
+2. https://eventhub.rahulshettyacademy.com/login
+automation9@gmail.com
+Test@123
+
+3. https://rahulshettyacademy.com/AutomationPractice/
+
+4. api 
+https://rahulshettyacademy.com/api/ecom/auth/login
+
+order api
+place order > network > headers
+
+https://rahulshettyacademy.com/api/ecom/order/create-order
+
+place order > network > payload
+
+{orders: [{country: "India", productOrderedId: "6960eac0c941646b7a8b3e68"}]}
+
+{orders: [{country: "India", productOrderedId: "6960eae1c941646b7a8b3ed3"}]}
+
+
+token:
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjJmYTY2MmU4NzMxYjMyNzBmN2VlOWUiLCJ1c2VyRW1haWwiOiJhdXRvbWF0aW9uOUBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo5ODc2NTQzMjEwLCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzk4Mzk3NTA5LCJleHAiOjE4Mjk5NTUxMDl9.olKfHArmqFgdFT-IYlM9dlOtr3HX_YlJtkyzMDLP7nQ
